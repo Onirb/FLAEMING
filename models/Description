@@ -1,0 +1,4 @@
+Models description:
+32x32MODEL.h5 - Model for RGB 32x32 
+64x64MAsk2MODEL.h5 - Model for RGB 64x64 with mask applied
+64x64MODEL.h5 - Model for RGB 64x64 without mask
