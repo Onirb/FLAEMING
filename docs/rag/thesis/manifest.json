@@ -1,0 +1,128 @@
+{
+  "source_pdf": "C\u00f3pia de thesisBC2025_comments_RCP.pdf",
+  "source_sha256": "9a3bc907f4205e58f54a9d26f1cb9d1451b58b1c97a95338540b97ab1f6fbc2c",
+  "page_count": 121,
+  "generator": "scripts/build_thesis_rag.py",
+  "parts": [
+    {
+      "slug": "00-front-matter",
+      "title": "Front matter, abstract and contents",
+      "pdf_start": 1,
+      "pdf_end": 16,
+      "printed_start": null,
+      "tags": [
+        "abstract",
+        "scope",
+        "lae",
+        "cnn",
+        "sc4k",
+        "cosmos2020"
+      ]
+    },
+    {
+      "slug": "chapter-01-introduction",
+      "title": "Chapter 1 \u2014 Introduction",
+      "pdf_start": 17,
+      "pdf_end": 28,
+      "printed_start": 1,
+      "tags": [
+        "introduction",
+        "lyman-alpha",
+        "lae",
+        "physics",
+        "selection"
+      ]
+    },
+    {
+      "slug": "chapter-02-data",
+      "title": "Chapter 2 \u2014 Data",
+      "pdf_start": 29,
+      "pdf_end": 38,
+      "printed_start": 13,
+      "tags": [
+        "data",
+        "catalog",
+        "sc4k",
+        "cosmos2020",
+        "subaru",
+        "rgb",
+        "data-processing",
+        "sampling",
+        "preprocessing"
+      ]
+    },
+    {
+      "slug": "chapter-03-methods",
+      "title": "Chapter 3 \u2014 Methods",
+      "pdf_start": 39,
+      "pdf_end": 66,
+      "printed_start": 23,
+      "tags": [
+        "methods",
+        "deep-learning",
+        "cnn",
+        "classification",
+        "regression",
+        "fine-tuning",
+        "metrics",
+        "saliency",
+        "perturbation",
+        "interpretability"
+      ]
+    },
+    {
+      "slug": "chapter-04-results",
+      "title": "Chapter 4 \u2014 Results",
+      "pdf_start": 67,
+      "pdf_end": 80,
+      "printed_start": 51,
+      "tags": [
+        "results",
+        "classification",
+        "regression",
+        "metrics",
+        "hetdex"
+      ]
+    },
+    {
+      "slug": "chapter-05-discussion",
+      "title": "Chapter 5 \u2014 Discussion",
+      "pdf_start": 81,
+      "pdf_end": 98,
+      "printed_start": 65,
+      "tags": [
+        "discussion",
+        "limitations",
+        "catastrophic-failures",
+        "perturbation",
+        "interpretability",
+        "saliency"
+      ]
+    },
+    {
+      "slug": "chapter-06-conclusion",
+      "title": "Chapter 6 \u2014 Conclusion and future directions",
+      "pdf_start": 99,
+      "pdf_end": 100,
+      "printed_start": 83,
+      "tags": [
+        "conclusion",
+        "future-work",
+        "limitations",
+        "classification",
+        "regression"
+      ]
+    },
+    {
+      "slug": "07-bibliography",
+      "title": "Bibliography",
+      "pdf_start": 101,
+      "pdf_end": 121,
+      "printed_start": 85,
+      "tags": [
+        "bibliography",
+        "references"
+      ]
+    }
+  ]
+}

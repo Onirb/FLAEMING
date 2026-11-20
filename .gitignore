@@ -1,0 +1,42 @@
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+config/paths.local.json
+reports/
+logs/
+
+# Source snapshots and trained/derived binary artefacts stay local.
+*.keras
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.fits
+*.fit
+*.fz
+*.parquet
+*.feather
+
+# Detailed run tables and machine-specific historical metadata remain local.
+# Public evidence is carried by reviewed Markdown reports and compact figures.
+runs/**/*.csv
+runs/**/*.tsv
+runs/**/*.json
+runs/**/*.log
+runs/**/*.err
+runs/historical_cosmos2_crossmatch_v1/REPORT.md
+runs/controlled_32x32_zp_feasibility_audit_v1/README.md
+runs/controlled_32x32_zp_feasibility_audit_v2/README.md

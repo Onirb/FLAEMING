@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<literature_index version="1.0" generated_at="2026-08-25" scope="FLAEMING bibliographic review">
+  <tag_definitions>
+    <tag id="selection-function" description="Selection, recovery, completeness or contamination." />
+    <tag id="spectroscopic-validation" description="Spectroscopy used for labels, confirmation or calibration." />
+    <tag id="broadband-photometry" description="Broadband photometry or its depth/uncertainty." />
+    <tag id="cnn" description="Convolutional neural network." />
+    <tag id="lae-physics" description="Physical interpretation of Ly-alpha emission." />
+    <tag id="high-redshift" description="Redshift regime outside the main COSMOS/SC4K target range." />
+    <tag id="gradient-boosting" description="Boosted-tree tabular classification." />
+    <tag id="tabular-photometry" description="Flux, magnitude and colour feature representation." />
+    <tag id="model-agreement" description="Candidate comparison across independent feature representations." />
+    <tag id="compactness" description="UV or image-domain central concentration and size." />
+    <tag id="lya-halo" description="Spatially extended Ly-alpha emission or CGM scattering." />
+  </tag_definitions>
+  <article id="arxiv-2606.25228" year="2026" status="accepted-proceedings" priority="1">
+    <title>The new era of Lyman alpha emitters (LAEs): Efficiency in the selection criteria</title>
+    <source type="arxiv" identifier="2606.25228" url="https://arxiv.org/abs/2606.25228" />
+    <author_keywords><keyword>LAE</keyword><keyword>ODIN</keyword><keyword>narrowband</keyword></author_keywords>
+    <project_tags><tag ref="selection-function" /><tag ref="broadband-photometry" /><tag ref="spectroscopic-validation" /></project_tags>
+    <role>direct-methodological-context</role>
+  </article>
+  <article id="arxiv-2605.12503" year="2026" status="submitted" priority="2">
+    <title>Unveiling Hidden Lyman Alpha Emitters in the DESI DR1 Data</title>
+    <source type="arxiv" identifier="2605.12503" url="https://arxiv.org/abs/2605.12503" />
+    <author_keywords><keyword>LAE</keyword><keyword>DESI</keyword><keyword>CNN</keyword></author_keywords>
+    <project_tags><tag ref="cnn" /><tag ref="spectroscopic-validation" /><tag ref="selection-function" /></project_tags>
+    <role>method-family-contrast</role>
+  </article>
+  <article id="arxiv-2406.01803" year="2024" status="accepted-version" priority="3">
+    <title>The clustering of Lyman Alpha Emitting galaxies at z=2-3</title>
+    <source type="arxiv" identifier="2406.01803" url="https://arxiv.org/abs/2406.01803" />
+    <author_keywords><keyword>LAE</keyword><keyword>ODIN</keyword><keyword>DESI</keyword><keyword>clustering</keyword></author_keywords>
+    <project_tags><tag ref="selection-function" /><tag ref="spectroscopic-validation" /></project_tags>
+    <role>survey-selection-context</role>
+  </article>
+  <article id="arxiv-2507.23654" year="2025" status="preprint" priority="4">
+    <title>The JWST Unveils the Bimodal Nature of Lyman Alpha Emitters at 3 &lt; z &lt; 7</title>
+    <source type="arxiv" identifier="2507.23654" url="https://arxiv.org/abs/2507.23654" />
+    <author_keywords><keyword>LAE</keyword><keyword>JWST</keyword><keyword>mergers</keyword></author_keywords>
+    <project_tags><tag ref="lae-physics" /><tag ref="high-redshift" /></project_tags>
+    <role>physical-interpretation-context</role>
+  </article>
+  <article id="arxiv-2605.20622" year="2026" status="accepted-mnras" priority="4">
+    <title>Connecting CGM enrichment with Lyman alpha emitters at 2.9 &lt; z &lt; 6.7</title>
+    <source type="arxiv" identifier="2605.20622" url="https://arxiv.org/abs/2605.20622" />
+    <author_keywords><keyword>LAE</keyword><keyword>CGM</keyword><keyword>MUSE</keyword></author_keywords>
+    <project_tags><tag ref="lae-physics" /><tag ref="spectroscopic-validation" /></project_tags>
+    <role>physical-interpretation-context</role>
+  </article>
+  <article id="arxiv-2606.25126" year="2026" status="accepted-proceedings" priority="5">
+    <title>The new era of Lyman alpha emitters (LAEs): Typical star formation histories of LAEs in the ILLUSTRIS simulation</title>
+    <source type="arxiv" identifier="2606.25126" url="https://arxiv.org/abs/2606.25126" />
+    <author_keywords><keyword>LAE</keyword><keyword>IllustrisTNG</keyword><keyword>star-formation-history</keyword></author_keywords>
+    <project_tags><tag ref="lae-physics" /></project_tags>
+    <role>simulation-context</role>
+  </article>
+  <article id="arxiv-1803.03789" year="2018" status="accepted-mnras" priority="5">
+    <title>Lyman-alpha emitters gone missing: the different evolution of the bright and faint populations</title>
+    <source type="arxiv" identifier="1803.03789" url="https://arxiv.org/abs/1803.03789" />
+    <author_keywords><keyword>LAE</keyword><keyword>IGM</keyword><keyword>CGM</keyword><keyword>reionization</keyword></author_keywords>
+    <project_tags><tag ref="lae-physics" /><tag ref="high-redshift" /></project_tags>
+    <role>high-redshift-physical-context</role>
+  </article>
+  <article id="arxiv-2607.22834" year="2026" status="submitted" priority="5">
+    <title>Reionization driven by the few: the ionizing budget of galaxies at z=5-10 from JWST/NIRSpec</title>
+    <source type="arxiv" identifier="2607.22834" url="https://arxiv.org/abs/2607.22834" />
+    <author_keywords><keyword>JWST</keyword><keyword>NIRSpec</keyword><keyword>reionization</keyword><keyword>ionizing-escape-fraction</keyword></author_keywords>
+    <project_tags><tag ref="lae-physics" /><tag ref="high-redshift" /><tag ref="spectroscopic-validation" /></project_tags>
+    <role>reionization-context</role>
+  </article>
+  <article id="doi-10.1051-0004-6361-202555170" year="2025" status="refereed" priority="1">
+    <title>A gradient boosting and broadband approach to finding Lyman-alpha emitting galaxies beyond narrowband surveys</title>
+    <source type="doi" identifier="10.1051/0004-6361/202555170" url="https://doi.org/10.1051/0004-6361/202555170" />
+    <author_keywords><keyword>LAE</keyword><keyword>broadband photometry</keyword><keyword>gradient boosting</keyword></author_keywords>
+    <project_tags><tag ref="gradient-boosting" /><tag ref="tabular-photometry" /><tag ref="model-agreement" /><tag ref="spectroscopic-validation" /></project_tags>
+    <role>complementary-broadband-classifier</role>
+  </article>
+  <topic id="compactness-and-spatial-structure" status="reviewed">
+    <project_tags><tag ref="compactness" /><tag ref="lya-halo" /><tag ref="lae-physics" /></project_tags>
+    <source type="arxiv" identifier="2501.07548" url="https://arxiv.org/abs/2501.07548" />
+    <source type="arxiv" identifier="0907.2235" url="https://arxiv.org/abs/0907.2235" />
+    <source type="arxiv" identifier="1104.2880" url="https://arxiv.org/abs/1104.2880" />
+    <source type="arxiv" identifier="1509.05143" url="https://arxiv.org/abs/1509.05143" />
+    <source type="arxiv" identifier="1710.10271" url="https://arxiv.org/abs/1710.10271" />
+    <role>thesis-saliency-interpretation</role>
+  </topic>
+</literature_index>

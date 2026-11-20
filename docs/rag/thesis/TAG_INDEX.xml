@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<thesis_rag_index>
+  <document file="00-front-matter.md" pdf_start="1" pdf_end="16">
+    <title>Front matter, abstract and contents</title>
+    <tags><tag>abstract</tag><tag>scope</tag><tag>lae</tag><tag>cnn</tag><tag>sc4k</tag><tag>cosmos2020</tag></tags>
+  </document>
+  <document file="chapter-01-introduction.md" pdf_start="17" pdf_end="28">
+    <title>Chapter 1 — Introduction</title>
+    <tags><tag>introduction</tag><tag>lyman-alpha</tag><tag>lae</tag><tag>physics</tag><tag>selection</tag></tags>
+  </document>
+  <document file="chapter-02-data.md" pdf_start="29" pdf_end="38">
+    <title>Chapter 2 — Data</title>
+    <tags><tag>data</tag><tag>catalog</tag><tag>sc4k</tag><tag>cosmos2020</tag><tag>subaru</tag><tag>rgb</tag><tag>data-processing</tag><tag>sampling</tag><tag>preprocessing</tag></tags>
+  </document>
+  <document file="chapter-03-methods.md" pdf_start="39" pdf_end="66">
+    <title>Chapter 3 — Methods</title>
+    <tags><tag>methods</tag><tag>deep-learning</tag><tag>cnn</tag><tag>classification</tag><tag>regression</tag><tag>fine-tuning</tag><tag>metrics</tag><tag>saliency</tag><tag>perturbation</tag><tag>interpretability</tag></tags>
+  </document>
+  <document file="chapter-04-results.md" pdf_start="67" pdf_end="80">
+    <title>Chapter 4 — Results</title>
+    <tags><tag>results</tag><tag>classification</tag><tag>regression</tag><tag>metrics</tag><tag>hetdex</tag></tags>
+  </document>
+  <document file="chapter-05-discussion.md" pdf_start="81" pdf_end="98">
+    <title>Chapter 5 — Discussion</title>
+    <tags><tag>discussion</tag><tag>limitations</tag><tag>catastrophic-failures</tag><tag>perturbation</tag><tag>interpretability</tag><tag>saliency</tag></tags>
+  </document>
+  <document file="chapter-06-conclusion.md" pdf_start="99" pdf_end="100">
+    <title>Chapter 6 — Conclusion and future directions</title>
+    <tags><tag>conclusion</tag><tag>future-work</tag><tag>limitations</tag><tag>classification</tag><tag>regression</tag></tags>
+  </document>
+  <document file="07-bibliography.md" pdf_start="101" pdf_end="121">
+    <title>Bibliography</title>
+    <tags><tag>bibliography</tag><tag>references</tag></tags>
+  </document>
+</thesis_rag_index>

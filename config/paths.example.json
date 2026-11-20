@@ -1,0 +1,35 @@
+{
+  "research_root": "D:/research/FLAEMING",
+  "classification": {
+    "prediction_table": "COMPARISON/TestPredictions64SAM.csv",
+    "test_images_root": "data/RGB MASK2/Test",
+    "model_candidates": [
+      "models/32x32MODEL.keras",
+      "models/32x32MODEL.h5",
+      "Codes/best_model.h5"
+    ]
+  },
+  "regression": {
+    "prediction_manifest": "data/REGRESSION/tables/PredictionDATAFRAME.csv",
+    "candidate_pairs": [
+      {
+        "target": "redshift (scaled)",
+        "model": "data/models/REG_32X32-redshiftScaled.h5",
+        "saved_output_table": "data/REGRESSION/tables/PredictionRedshiftScaled.csv",
+        "alignment": "verified"
+      },
+      {
+        "target": "log10(EW0)",
+        "model": "data/models/REG_32X32-EWlog.h5",
+        "saved_output_table": "data/REGRESSION/tables/PredictionEWlog.csv",
+        "alignment": "unverified"
+      },
+      {
+        "target": "Lyman-alpha luminosity (RobustScaler)",
+        "model": "data/models/REG_32X32-LymanLumRobustScaled.h5",
+        "saved_output_table": "data/REGRESSION/tables/PredictionLymanLumRobustScaled.csv",
+        "alignment": "verified"
+      }
+    ]
+  }
+}

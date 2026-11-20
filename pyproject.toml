@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flaeming-revisit"
+version = "0.1.0"
+description = "Read-only, reproducible revisit of the FLAEMING MSc research pipeline."
+requires-python = ">=3.12"
+dependencies = [
+  "tensorflow==2.21.0",
+  "h5py>=3.14,<4",
+  "Pillow>=12,<13",
+  "pandas>=2.2,<3",
+  "scipy>=1.14,<2",
+  "pypdf>=5,<7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
