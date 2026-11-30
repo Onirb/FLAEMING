@@ -16,6 +16,17 @@ CNN classifier before regression analyses. This repository does not treat
 rendered-image diagnostics as calibrated photometry or as direct measurements
 of Lyman-alpha escape.
 
+## Animated workflow
+
+![Animated FLAEMING workflow showing Subaru cutouts, Lupton RGB, CNN classification and SmoothGrad](docs/assets/flaeming-workflow.gif)
+
+The animation follows the workflow from three position-matched Subaru/Suprime-Cam
+FITS cutouts (`g+` → blue, `r+` → green, `i+` → red) through the 32 × 32 Lupton RGB
+composite, CNN classification and SmoothGrad saliency. The cutouts and composite
+come from thesis Figure 2.7A–D. The LAE prediction and saliency example are from
+Figure 3.9B. The moving filter window and feature-map grids are illustrative.
+[Read the thesis at the University of Porto](https://repositorio-aberto.up.pt/bitstream/10216/168379/2/733456.pdf).
+
 ## Current state
 
 The reproducibility work has established:
@@ -74,7 +85,7 @@ These checks do not require the private research snapshot:
 ```powershell
 .\.venv\Scripts\python.exe -m pytest
 .\.venv\Scripts\python.exe -m compileall -q src scripts
-.\.venv\Scripts\python.exe scripts\search_thesis_rag.py "32x32 RGB"
+.\.venv\Scripts\python.exe scripts\search_thesis_rag.py "Image construction" --tags rgb --limit 1
 ```
 
 Data-dependent audits use the configured `research_root`. Start with:
