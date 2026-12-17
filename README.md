@@ -36,12 +36,23 @@ The reproducibility work has established:
 - explicit provenance for selection, redshift labels and regression scaling;
 - a page-traceable local thesis retrieval corpus;
 - controlled preprocessing, saliency and negative-composition audits;
-- paired GRI/GRIz and Lupton-RGB/RGB+z experiments.
+- paired GRI/GRIz and Lupton-RGB/RGB+z experiments (`D018`, `D020`);
+- broadband counterfactual and SmoothGrad saliency audits across frozen Lupton-RGB (`D021`: [C1.5.1–3](runs/lya_c15_controls_v1/README.md), [C1.5.4–6 & SmoothGrad](runs/lya_c15_extended_v1/README.md)) and linear `A0_raw_gri` (`D022`: [A0 counterfactuals & SC4K crossmatch](runs/lya_c15_raw_a0_v1/README.md));
+- a calibrated `NB711`/`NB816` narrow-band photometry pilot evaluated against gates G1–G6 (`D023`: [NB711/NB816 pilot](runs/narrowband_nb711_nb816_calibrated_v1/README.md));
+- color-vs-morphology decomposition on the identity-verified `6,572`-source linear GRI split (`D024`: [color vs. morphology](runs/trackb_color_vs_morphology_v1/README.md));
+- single-factor linear-space PSF and spatial-shift augmentation interventions (`D025`: [PSF/shift interventions](runs/trackb_a0_psf_shift_aug_v1/README.md)).
 
-The z+ extension is retained as a documented neutral/negative result. Across
+The `z+` extension is retained as a documented neutral/negative result. Across
 seven paired seeds on the same controlled split, GRIz slightly increased mean
 LAE precision but reduced mean recall, F1, ROC AUC and PR AUC relative to GRI.
 This does not imply that z+ lacks astrophysical information.
+
+In Track B linear GRI modeling (`D024`–`D025`), aperture photometry/color and
+radial profile capture most of the internal separability, whereas linear-space
+`±4 px` shift and Gaussian PSF augmentations are retained as a documented
+negative result: they slightly raise internal F1 (`0.7566` to `0.7632–0.7657`)
+while reducing external HETDEX recall (`-1.95` to `-6.60 pp`) and widening the
+`ref r+` asymmetry.
 
 See [the decision log](docs/DECISOES.md),
 [the compact reproducibility report](docs/REPRODUCIBILITY_REPORT_V2.md) and
